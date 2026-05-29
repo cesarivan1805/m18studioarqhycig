@@ -1,0 +1,16 @@
+# Variables de entorno — NUNCA subir a Git
+.env
+.env.local
+.env.production
+
+# Dependencias (si en el futuro usas npm)
+node_modules/
+
+# Archivos de sistema operativo
+.DS_Store
+Thumbs.db
+
+# Caché de editores
+.vscode/
+.idea/
+*.swp
